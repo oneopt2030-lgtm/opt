@@ -1,0 +1,11 @@
+{
+  "Home": {
+    "title": "Ready for your first task",
+    "subtitle": "This page is localized using next-intl.",
+    "currentDateLabel": "Current date",
+    "currentNumberLabel": "Example number",
+    "languageLabel": "Language",
+    "timeZoneLabel": "Time zone",
+    "unknownTimeZone": "Unknown"
+  }
+}
