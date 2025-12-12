@@ -1,0 +1,11 @@
+{
+  "Home": {
+    "title": "جاهز لمهمتك الأولى",
+    "subtitle": "هذه الصفحة مترجمة باستخدام next-intl.",
+    "currentDateLabel": "التاريخ الحالي",
+    "currentNumberLabel": "مثال على رقم",
+    "languageLabel": "اللغة",
+    "timeZoneLabel": "المنطقة الزمنية",
+    "unknownTimeZone": "غير معروف"
+  }
+}
